@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Luis Fernando Alonso Velazquez — Software Engineer specialized in Adobe Experience Manager, Veeva Publishing, Digital Content Operations and Quality Engineering."
+    />
+    <meta name="theme-color" content="#05090f" />
+    <meta property="og:title" content="Luis Fernando Alonso Velazquez — Software Engineer" />
+    <meta
+      property="og:description"
+      content="I build digital experiences that drive impact at scale. AEM, Veeva, React, Node.js and QA."
+    />
+    <meta property="og:type" content="website" />
+    <title>Luis Fernando Alonso Velazquez — Software Engineer</title>
+    <script>
+      // Aplica el tema guardado antes del primer paint para evitar parpadeo.
+      (() => {
+        const stored = localStorage.getItem('portfolio-theme')
+        const dark = stored ? stored === 'dark' : !window.matchMedia('(prefers-color-scheme: light)').matches
+        document.documentElement.classList.toggle('dark', dark)
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
