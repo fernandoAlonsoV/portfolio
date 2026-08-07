@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  // El sitio se publica en https://fernandoalonsov.github.io/portfolio/
-  base: process.env.VITE_BASE ?? '/portfolio/',
+  // Sirve desde la raíz; usa VITE_BASE si el sitio cuelga de un subdirectorio.
+  base: process.env.VITE_BASE ?? '/',
   plugins: [react()],
 })
