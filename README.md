@@ -7,7 +7,7 @@ mobile, tablet y desktop, con tema claro/oscuro.
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173/portfolio/
+npm run dev        # http://localhost:5173
 npm run build      # bundle de producción en dist/
 npm run preview    # sirve dist/
 npm run lint       # eslint
@@ -36,8 +36,6 @@ prefiera claro.
 
 ## Despliegue
 
-El build usa `base: '/portfolio/'` para GitHub Pages. Para desplegar en un dominio propio o en la
-raíz, ejecuta `VITE_BASE=/ npm run build`.
-
-El workflow `.github/workflows/deploy.yml` publica `dist/` en GitHub Pages en cada push a `main`
-(hay que activar Pages → Source: GitHub Actions en la configuración del repo).
+`npm run build` genera un sitio estático en `dist/` listo para cualquier hosting (Vercel, Netlify,
+Cloudflare Pages, un bucket…). Si el sitio no se sirve desde la raíz del dominio, indica el
+subdirectorio con `VITE_BASE=/portfolio/ npm run build`.
